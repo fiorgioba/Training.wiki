@@ -1,3 +1,9 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-my-training-test)
+
+
+
 # Heading 1
 Here my text.
 | **Information type** | **Description** |
@@ -9,7 +15,7 @@ Here my text.
 ![OIP](https://github.com/fiorgioba/Training/blob/main/OIP.jpeg)
 
 ## Heading 2
-### Heading 3
+### This is my training test
 Welcome to the Training wiki!
 
 [fiorgioba3@yahoo.it](mailto:fiorgioba3@yahoo.it)
