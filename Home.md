@@ -9,3 +9,5 @@ Here my text.
 ## Heading 2
 ### Heading 3
 Welcome to the Training wiki!
+
+[fiorgioba3@yahoo.it](mailto:fiorgioba3@yahoo.it)
